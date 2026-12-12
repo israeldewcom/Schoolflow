@@ -1,6 +1,6 @@
 /* ==========================================================================================================
    Twodexa Live Classes room (sf-live.js)
-   Study Arena's own classroom, used by Twodexa. One teacher, hundreds of learners (up to 500 per room, tested
+   ChangeX Arena's own classroom, used by Twodexa. One teacher, hundreds of learners (up to 500 per room, tested
    with 380). The teacher sends one stream to the server and the server copies it to everyone, so nothing needs open
    UDP ports or a TURN server. Learners are muted until the teacher gives them the stage. Audio-only mode uses about
    11 MB an hour. A shared whiteboard sends tiny stroke messages instead of video.
@@ -124,7 +124,7 @@ st.textContent = `
 `;
 document.head.appendChild(st);
 
-/* ---------- the classroom (from Study Arena Live) ---------- */
+/* ---------- the classroom (from ChangeX Arena Live) ---------- */
 const LV = { on: false };
 const LV_SEG = 2000;
 const LV_TIERS = {
