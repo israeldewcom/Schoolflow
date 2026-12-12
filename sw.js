@@ -5,7 +5,7 @@
  * - Navigations: network-first with offline fallback
  * Bump VERSION on every release so users get the update prompt.
  */
-const VERSION = 'v1.3.0';
+const VERSION = 'v1.4.0';
 const SHELL = 'sf-shell-' + VERSION;
 const STATIC = 'sf-static-' + VERSION;
 const API = 'sf-api-' + VERSION;
